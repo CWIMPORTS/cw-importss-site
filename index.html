@@ -77,6 +77,12 @@
         color: var(--gold);
       }
 
+      .nav-tab {
+        color: var(--gold);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
       .btn,
       .buy {
         display: inline-flex;
@@ -436,6 +442,13 @@
       @media (max-width: 620px) {
         .nav {
           padding: 13px 0;
+          flex-wrap: wrap;
+        }
+
+        .nav-tab {
+          order: 3;
+          flex-basis: 100%;
+          text-align: center;
         }
 
         .brand {
@@ -505,6 +518,7 @@
     <header>
       <div class="wrap nav">
         <div class="brand">CW <span>IMPORTSS</span></div>
+        <a class="nav-tab" href="#assistencia">Assistência técnica</a>
         <a class="btn" href="https://wa.me/5595981245753" target="_blank" rel="noopener">
           Fale conosco
         </a>
@@ -653,7 +667,7 @@
         </section>
       </section>
 
-      <section class="service" aria-labelledby="assistance-title">
+      <section class="service" id="assistencia" aria-labelledby="assistance-title">
         <div class="eyebrow">Novo serviço</div>
         <h2 id="assistance-title">Assistência técnica para celulares</h2>
         <p>Consulte disponibilidade e peça seu orçamento pelo WhatsApp.</p>
