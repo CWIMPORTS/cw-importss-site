@@ -310,7 +310,14 @@
         text-align: center;
       }
 
+      .buy:disabled {
+        cursor: not-allowed;
+        opacity: 0.6;
+        box-shadow: none;
+      }
+
       .about,
+      .service,
       .opportunity {
         margin: 0 0 30px;
         padding: clamp(24px, 5vw, 42px);
@@ -321,6 +328,7 @@
       }
 
       .about h2,
+      .service h2,
       .opportunity h2 {
         margin: 0 0 12px;
         color: var(--gold);
@@ -329,10 +337,29 @@
       }
 
       .about p,
+      .service p,
       .opportunity p {
         max-width: 800px;
         margin: 10px auto;
         color: var(--muted);
+      }
+
+      .service-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 10px;
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 0;
+        list-style: none;
+        text-align: left;
+      }
+
+      .service-list li {
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #ffffff08;
       }
 
       .about .tagline {
@@ -546,15 +573,15 @@
             </article>
             <article class="product">
               <div class="photo"><img src="images/fone-fnba3.jpg" alt="Fone FNBA3" loading="lazy" /></div>
-              <div class="info"><span class="category">Fones</span><h3>Fone FNBA3</h3><p class="battery-life">Autonomia da bateria: 3 a 5 horas</p><p class="price">R$ 90,00</p><p class="shipping-badge"><span aria-hidden="true">🚚</span> Frete grátis</p><a class="buy" href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%3A%20Fone%20FNBA3" target="_blank" rel="noopener">Consultar pelo WhatsApp</a></div>
+              <div class="info"><span class="category">Fones</span><h3>Fone FNBA3</h3><p class="battery-life">Autonomia da bateria: 3 a 5 horas</p><p class="price">R$ 90,00</p><button class="buy" type="button" disabled>Esgotado</button></div>
             </article>
             <article class="product">
               <div class="photo"><img src="images/fone-gold-fnbr3.jpg" alt="Fone Gold FNBR3" loading="lazy" /></div>
               <div class="info"><span class="category">Fones</span><h3>Fone Gold FNBR3</h3><p class="battery-life">Autonomia da bateria: 5 horas</p><p class="price">R$ 135,00</p><p class="shipping-badge"><span aria-hidden="true">🚚</span> Frete grátis</p><a class="buy" href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%3A%20Fone%20Gold%20FNBR3" target="_blank" rel="noopener">Consultar pelo WhatsApp</a></div>
             </article>
             <article class="product">
-              <div class="photo"><img src="images/fone-que-enrola-na-orelha.jpg?v=936e473" alt="Fone esportivo de encaixe" loading="lazy" /></div>
-              <div class="info"><span class="category">Fones</span><h3>Fone esportivo de encaixe</h3><p class="battery-life">Autonomia da bateria: 4 horas</p><p class="price">R$ 90,00</p><p class="shipping-badge"><span aria-hidden="true">🚚</span> Frete grátis</p><a class="buy" href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%3A%20Fone%20esportivo%20de%20encaixe" target="_blank" rel="noopener">Consultar pelo WhatsApp</a></div>
+              <div class="photo"><img src="images/fone-que-enrola-na-orelha.jpg?v=936e473" alt="Fone de ouvido esportivo" loading="lazy" /></div>
+              <div class="info"><span class="category">Fones</span><h3>Fone de ouvido esportivo</h3><p class="battery-life">Autonomia da bateria: 4 horas</p><p class="price">R$ 99,00</p><p class="shipping-badge"><span aria-hidden="true">🚚</span> Frete grátis</p><a class="buy" href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%3A%20Fone%20de%20ouvido%20esportivo" target="_blank" rel="noopener">Consultar pelo WhatsApp</a></div>
             </article>
             <article class="product">
               <div class="photo"><img src="images/fone-tws-sem-borracha.jpg" alt="Fone TWS sem borracha" loading="lazy" /></div>
@@ -624,6 +651,25 @@
             </article>
           </div>
         </section>
+      </section>
+
+      <section class="service" aria-labelledby="assistance-title">
+        <div class="eyebrow">Novo serviço</div>
+        <h2 id="assistance-title">Assistência técnica para celulares</h2>
+        <p>Consulte disponibilidade e peça seu orçamento pelo WhatsApp.</p>
+        <ul class="service-list">
+          <li>Troca de tela</li>
+          <li>Troca de bateria</li>
+          <li>Reparo de conector de carga</li>
+          <li>Reparos internos</li>
+          <li>Software e configuração</li>
+        </ul>
+        <a
+          class="btn"
+          href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20para%20assist%C3%AAncia%20t%C3%A9cnica%20de%20celular."
+          target="_blank"
+          rel="noopener"
+        >Solicitar orçamento pelo WhatsApp</a>
       </section>
 
       <section class="about">
