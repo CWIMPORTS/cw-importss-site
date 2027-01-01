@@ -317,6 +317,7 @@
       }
 
       .about,
+      .service,
       .opportunity {
         margin: 0 0 30px;
         padding: clamp(24px, 5vw, 42px);
@@ -327,6 +328,7 @@
       }
 
       .about h2,
+      .service h2,
       .opportunity h2 {
         margin: 0 0 12px;
         color: var(--gold);
@@ -335,10 +337,29 @@
       }
 
       .about p,
+      .service p,
       .opportunity p {
         max-width: 800px;
         margin: 10px auto;
         color: var(--muted);
+      }
+
+      .service-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 10px;
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 0;
+        list-style: none;
+        text-align: left;
+      }
+
+      .service-list li {
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #ffffff08;
       }
 
       .about .tagline {
@@ -630,6 +651,25 @@
             </article>
           </div>
         </section>
+      </section>
+
+      <section class="service" aria-labelledby="assistance-title">
+        <div class="eyebrow">Novo serviço</div>
+        <h2 id="assistance-title">Assistência técnica para celulares</h2>
+        <p>Consulte disponibilidade e peça seu orçamento pelo WhatsApp.</p>
+        <ul class="service-list">
+          <li>Troca de tela</li>
+          <li>Troca de bateria</li>
+          <li>Reparo de conector de carga</li>
+          <li>Reparos internos</li>
+          <li>Software e configuração</li>
+        </ul>
+        <a
+          class="btn"
+          href="https://wa.me/5595981245753?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20para%20assist%C3%AAncia%20t%C3%A9cnica%20de%20celular."
+          target="_blank"
+          rel="noopener"
+        >Solicitar orçamento pelo WhatsApp</a>
       </section>
 
       <section class="about">
